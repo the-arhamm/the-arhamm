@@ -1,16 +1,29 @@
-## Hi there 👋
+# Arham Naeem
 
-<!--
-**the-arhamm/the-arhamm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer from Faisalabad, Pakistan. I build database driven ERP systems with Oracle APEX and PL/SQL.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Oracle APEX applications for ERP workflows
+- PL/SQL packages, procedures and business logic
+- SQL reports, dashboards and data validation
+- Bug fixing and change requests on live ERP modules
+
+## Current work
+
+I work as an Oracle APEX ERP developer. My daily work covers inventory, sales and finance workflows, along with the reports and dashboards operations teams use to run the business.
+
+I have also built a retail operations system in Oracle APEX. It covers inventory, point of sale with automatic stock deduction, role based login, dashboard KPIs, stock ledger and returns reports, and an audit log.
+
+## Tools
+
+Oracle APEX · Oracle Database · PL/SQL · SQL · HTML · CSS · JavaScript
+
+## What I am learning
+
+Data quality and validation in enterprise systems. I am interested in how reliable data changes the quality of reports and decisions.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/arhammdev
+- Location: Faisalabad, Pakistan
