@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Arham Naeem. Oracle APEX, PL/SQL, SQL, JavaScript and web development. Learning Python, machine learning, PyTorch and AI agents." width="100%" />
+<img src="assets/banner-live.svg" alt="Arham Naeem. Oracle APEX, PL/SQL, SQL, JavaScript and web development. Learning Python, machine learning, PyTorch and AI agents." width="100%" />
 
 <p><strong>I build ERP systems on Oracle APEX. PL/SQL business logic, reports and data people can trust.</strong></p>
 
