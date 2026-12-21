@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4C75,50:1B7A6E,100:2E7D32&height=190&section=header&text=Arham%20Naeem&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Oracle%20APEX%20and%20PL%2FSQL%20Developer&descAlignY=58&descSize=17" alt="Arham Naeem banner" width="100%" />
+<img src="assets/banner.svg" alt="Arham Naeem. Oracle APEX, PL/SQL, SQL, JavaScript and web development. Learning Python, machine learning, PyTorch and AI agents." width="100%" />
 
-<a href="https://github.com/the-arhamm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=1B7A6E&center=true&vCenter=true&width=560&lines=I+build+ERP+systems+on+Oracle+APEX;PL%2FSQL+business+logic+and+reports;Data+people+can+trust" alt="Typing intro" />
-</a>
+<p><strong>I build ERP systems on Oracle APEX. PL/SQL business logic, reports and data people can trust.</strong></p>
 
 <br />
 
@@ -99,8 +97,6 @@ Architecture studio website with services, project category filters, testimonial
 - Location: Faisalabad, Pakistan
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E7D32,50:1B7A6E,100:0F4C75&height=90&section=footer" alt="Footer banner" width="100%" />
 
 Thanks for visiting my profile.
 
